@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 20px;
+    min-height: 100vh;
+    
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    gap: 400px;
+    width: 100%;
+    padding: 20px;
+    /* border: 2px solid blue; */
+    position: relative;
+
+    
+
+}
+.rowContent2{
+    /* border: 1px solid black; */
+    top: 300px;
+    margin: 70px 40px;
+    padding: 20px;
+    width: 100%;
+    font-family: serif;
+    font-size: 16px;
+    font-weight: lighter;
+    color: #909090;
+}
+.imageContent{
+    position: relative;
+}
+
+.smallImage{
+    /* border: 2px solid green; */
+    padding: 20px;
+    position: absolute;
+    top: 370px;
+    left: 400px;
+
+}
+button{
+    background-color: black;
+    color: #fff;
+    height: 30px;
+    width: 100px;
+    /* padding: 0; */
+    position: absolute;
+    left:20px ;
+    bottom: 20px;
+    border: 1px solid black;
+
+}
+.title{
+    /* border: 1px solid black; */
+    padding: 50px;
+    width: 445px;
+    height: 236px;
+    position: absolute;
+    left: 20rem;
+    bottom: 0;
+    right: 0;
+    top:0;
+    background-color: white;
+    color: black;
+    /* line-height: 40px; */
+
+}
+
+.title h1 {
+    font-size: 32px;
+    font-weight:bold;
+    line-height: 35px;
+
+}
+.title p{
+    line-height: 60px;
+    font-size: 16px;
+    font-weight: light;
+    color: #909090;
+}
+footer{
+    margin: 20px;
+    
+
+}
